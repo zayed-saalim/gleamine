@@ -7,7 +7,7 @@ import { defineConfig } from 'vite';
 export default defineConfig(() => {
   return {
     // GitHub Pages configuration
-    base: '/gleamine/',
+    base: '/',
 
     plugins: [
       react(),
